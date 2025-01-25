@@ -2,4 +2,4 @@
 
 ### Descripción del contenido
 
-Disfruta de su contenido siguiendo las **instrucciones**
+Disfruta de su contenido siguiendo las **[Instrucciones](https://github.com/rurream/avengers-curso/wiki/Instrucciones)**
