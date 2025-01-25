@@ -2,4 +2,4 @@
 
 ### Descripción del contenido
 
-Disfruta de su contenido siguiendo las 
+Disfruta de su contenido siguiendo las **instrucciones**
